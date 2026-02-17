@@ -1,0 +1,62 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 1rem 0;
+    transition: all 0.3s ease;
+    background-color: transparent;
+}
+
+.navbar--scrolled {
+    background-color: rgba(15, 23, 42, 0.95);
+    /* Deep Navy with opacity */
+    backdrop-filter: blur(10px);
+    padding: 0.75rem 0;
+    box-shadow: var(--shadow-md);
+}
+
+.navbar__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar__logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--color-white);
+    letter-spacing: -0.025em;
+}
+
+.navbar__logo-highlight {
+    color: var(--color-accent);
+}
+
+.navbar__links {
+    display: flex;
+    gap: 2rem;
+}
+
+.navbar__links a {
+    color: #CBD5E1;
+    /* Light slate */
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.navbar__links a:hover {
+    color: var(--color-white);
+}
+
+.navbar__actions {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.navbar__link {
+    color: var(--color-white);
+    font-weight: 500;
+}

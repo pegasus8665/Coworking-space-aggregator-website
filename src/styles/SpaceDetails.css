@@ -1,0 +1,115 @@
+.details__gallery {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 0.5rem;
+    height: 500px;
+    background: #000;
+}
+
+.gallery__main img,
+.gallery__grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.gallery__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+}
+
+.gallery__more {
+    background: #333;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.details__content-wrapper {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 4rem;
+}
+
+.details__location {
+    color: var(--color-text-muted);
+    font-size: 1.125rem;
+    margin-bottom: 2rem;
+}
+
+.details__section {
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.amenities-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.amenities-grid span::before {
+    content: '✓';
+    color: var(--color-accent);
+    margin-right: 0.5rem;
+}
+
+.map-placeholder {
+    height: 200px;
+    background: #E2E8F0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-muted);
+    border-radius: var(--radius-md);
+}
+
+.booking-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    position: sticky;
+    top: 100px;
+    border: 1px solid #E2E8F0;
+}
+
+.pricing-option {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    border: 1px solid #E2E8F0;
+    border-radius: var(--radius-md);
+    margin-bottom: 0.5rem;
+    cursor: pointer;
+}
+
+.pricing-option.selected {
+    border-color: var(--color-accent);
+    background: #EFF6FF;
+}
+
+.option-price {
+    font-weight: 700;
+}
+
+@media (max-width: 900px) {
+    .details__gallery {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+
+    .details__content-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-card {
+        position: static;
+    }
+}
